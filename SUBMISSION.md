@@ -3,7 +3,7 @@
 Problem: 84
 Claim class: PARTIAL (finite lower bound / explicit witnesses)
 Submitter: David Balsa <davidbp87@gmail.com>
-Repository: __REPO__
+Repository: https://github.com/davidbp87-droid/erdos-84-f19-lower-bound
 
 Title: f(19) >= 28,941 for Erdős #84: 7,599 explicit cycle-length sets
 containing 19, on top of the verified f(18) >= 21,342
